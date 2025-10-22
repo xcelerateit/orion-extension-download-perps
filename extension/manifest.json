@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Orion → TradingView",
+  "version": "1.0.0",
+  "description": "Grab the top 15 Orion Terminal screener symbols and download a TradingView import file.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["https://orionterminal.com/*"],
+  "action": {
+    "default_title": "Orion Download",
+    "default_icon": {
+      "16": "./icons/icon16.png",
+      "32": "./icons/icon32.png",
+      "48": "./icons/icon48.png",
+      "128": "./icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "./icons/icon16.png",
+    "32": "./icons/icon32.png",
+    "48": "./icons/icon48.png",
+    "128": "./icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  }
+}
